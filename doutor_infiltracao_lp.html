@@ -36,10 +36,10 @@
     --shadow-sm: 0 1px 2px rgba(14, 34, 64, 0.06), 0 1px 3px rgba(14, 34, 64, 0.04);
     --shadow-md: 0 4px 12px rgba(14, 34, 64, 0.08);
     --shadow-lg: 0 12px 32px rgba(14, 34, 64, 0.12);
-    --radius-sm: 8px;
-    --radius-md: 16px;
-    --radius-lg: 24px;
-    --radius-xl: 32px;
+    --radius-sm: 3px;
+    --radius-md: 4px;
+    --radius-lg: 5px;
+    --radius-xl: 6px;
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -89,15 +89,15 @@
     display: flex; align-items: center; gap: 4px;
   }
   .nav-links a {
-    padding: 8px 16px; border-radius: 999px;
+    padding: 8px 16px; border-radius: 3px;
     font-size: 14px; font-weight: 500; color: var(--navy-800);
     transition: background 0.15s;
   }
   .nav-links a:hover { background: var(--bg-soft); }
-  .nav-links a.active { background: var(--green-100); color: var(--green-700); }
+  .nav-links a.active { background: var(--green-100); color: var(--green-700); border-radius: 3px; }
   .cta-primary {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 11px 22px; border-radius: 999px;
+    padding: 11px 22px; border-radius: 3px;
     background: var(--green-600); color: #fff;
     font-size: 14px; font-weight: 600;
     transition: background 0.15s, transform 0.1s;
@@ -123,7 +123,7 @@
   }
   .hero-badge {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 7px 14px; border-radius: 999px;
+    padding: 7px 14px; border-radius: 3px;
     background: rgba(255, 255, 255, 0.10);
     border: 1px solid rgba(255, 255, 255, 0.20);
     font-size: 13px; font-weight: 500;
@@ -131,7 +131,7 @@
     backdrop-filter: blur(8px);
   }
   .hero-badge::before {
-    content: ''; width: 8px; height: 8px; border-radius: 50%;
+    content: ''; width: 8px; height: 8px; border-radius: 2px;
     background: var(--green-500); display: block;
     box-shadow: 0 0 0 0 rgba(52, 160, 82, 0.6);
     animation: pulse 2s infinite;
@@ -157,7 +157,7 @@
   }
   .cta-secondary {
     display: inline-flex; align-items: center; gap: 8px;
-    padding: 11px 22px; border-radius: 999px;
+    padding: 11px 22px; border-radius: 3px;
     background: transparent; color: #fff;
     border: 1px solid rgba(255, 255, 255, 0.36);
     font-size: 14px; font-weight: 600;
@@ -202,7 +202,7 @@
   .marquee-item.placeholder {
     height: 52px; min-width: 140px;
     border: 1.5px dashed var(--border-strong);
-    border-radius: 8px;
+    border-radius: 2px;
     display: flex; align-items: center; justify-content: center;
     font-size: 11px; font-weight: 600; color: var(--text-light);
     letter-spacing: 0.05em;
@@ -225,7 +225,7 @@
   .about-photo {
     position: relative;
     aspect-ratio: 4/5;
-    border-radius: var(--radius-lg);
+    border-radius: 4px;
     overflow: hidden;
     background:
       linear-gradient(160deg, rgba(14, 34, 64, 0.20) 0%, transparent 40%, rgba(14, 34, 64, 0.65) 100%),
@@ -237,7 +237,7 @@
     background: rgba(0, 0, 0, 0.55);
     backdrop-filter: blur(8px);
     color: rgba(255, 255, 255, 0.85);
-    padding: 8px 14px; border-radius: 999px;
+    padding: 8px 14px; border-radius: 3px;
     font-size: 11px; font-weight: 600; letter-spacing: 0.05em;
     border: 1px dashed rgba(255, 255, 255, 0.4);
   }
@@ -260,7 +260,7 @@
   .big-number-card {
     background: #fff;
     border: 1px solid var(--border);
-    border-radius: var(--radius-md);
+    border-radius: 3px;
     padding: 24px 20px;
     transition: border-color 0.15s, transform 0.15s;
   }
@@ -281,8 +281,7 @@
     margin-top: 8px; line-height: 1.35;
   }
 
-  /* ─────────────── BENEFITS (Por que) ─────────────── */
-  .benefits { padding: 96px 0; background: #fff; }
+  /* ─────────────── SECTION HEADER (shared) ─────────────── */
   .section-header {
     max-width: 760px; margin: 0 auto 56px; text-align: center;
   }
@@ -298,34 +297,11 @@
   .section-header p {
     font-size: 17px; line-height: 1.55; color: var(--text-muted); margin-top: 16px;
   }
-  .benefits-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px;
-  }
-  .benefit-card {
-    background: var(--bg-soft);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    padding: 28px;
-  }
-  .benefit-icon {
-    width: 44px; height: 44px; border-radius: 12px;
-    background: var(--navy-700); color: #fff;
-    display: flex; align-items: center; justify-content: center;
-    margin-bottom: 18px;
-  }
-  .benefit-icon svg { width: 22px; height: 22px; }
-  .benefit-card h3 {
-    font-size: 17px; font-weight: 700; color: var(--navy-900);
-    margin-bottom: 8px;
-  }
-  .benefit-card p {
-    font-size: 14px; line-height: 1.55; color: var(--text-muted);
-  }
 
   /* ─────────────── BENTO de soluções ─────────────── */
   .bento-section {
     padding: 96px 0;
-    background: var(--bg-soft);
+    background: #fff;
   }
   .section-header-split {
     display: flex; align-items: end; justify-content: space-between;
@@ -344,7 +320,7 @@
   .section-header-split .ver-todos {
     font-size: 14px; font-weight: 600; color: var(--green-700);
     display: inline-flex; align-items: center; gap: 6px;
-    padding: 10px 18px; border-radius: 999px;
+    padding: 10px 18px; border-radius: 3px;
     background: var(--green-100);
     transition: background 0.15s;
   }
@@ -357,9 +333,9 @@
   }
   .bento-card {
     position: relative;
-    background: #fff;
+    background: var(--bg-soft);
     border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
+    border-radius: 4px;
     padding: 28px;
     cursor: pointer;
     overflow: hidden;
@@ -383,10 +359,11 @@
   .bento-card:hover .bento-visual { transform: scale(1.04); }
   .bento-content { position: relative; z-index: 2; max-width: 58%; }
   /* Middle cards (c/d/e): título ocupa largura total, imagem fica no rodapé full-width */
+  .bento-b .bento-content,
   .bento-c .bento-content,
   .bento-d .bento-content,
-  .bento-e .bento-content { max-width: 100%; }
-  .bento-c p, .bento-d p, .bento-e p { max-width: 30ch; }
+  .bento-e .bento-content { max-width: 100%; padding-right: 44px; }
+  .bento-b p, .bento-c p, .bento-d p, .bento-e p { max-width: 30ch; }
   .bento-card h3 {
     font-size: 21px; font-weight: 700; color: var(--navy-900);
     letter-spacing: -0.015em; margin-bottom: 8px; line-height: 1.2;
@@ -397,10 +374,10 @@
   }
   .bento-arrow {
     position: absolute; top: 20px; right: 20px; z-index: 3;
-    width: 32px; height: 32px; border-radius: 50%;
+    width: 32px; height: 32px; border-radius: 3px;
     background: var(--bg-soft);
     display: flex; align-items: center; justify-content: center;
-    color: var(--navy-900);
+    color: var(--blue-500);
     transition: background 0.15s, color 0.15s;
   }
   .bento-arrow svg { width: 14px; height: 14px; }
@@ -430,7 +407,7 @@
   /* Bento visuals — Pexels images via background-image */
   .visual-laje {
     bottom: -32px; right: -32px; width: 500px; height: 340px;
-    border-radius: 18px;
+    border-radius: 3px;
     background:
       linear-gradient(180deg, rgba(14, 34, 64, 0) 50%, rgba(14, 34, 64, 0.18) 100%),
       url('https://images.pexels.com/photos/8853474/pexels-photo-8853474.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1280') center/cover no-repeat;
@@ -438,8 +415,8 @@
     box-shadow: 0 8px 24px rgba(14, 34, 64, 0.08);
   }
   .visual-banheiro {
-    bottom: -24px; right: -24px; width: 340px; height: 270px;
-    border-radius: 16px;
+    bottom: 20px; right: 20px; left: 20px; height: 200px;
+    border-radius: 3px;
     background:
       url('https://images.pexels.com/photos/16501255/pexels-photo-16501255.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1280') center/cover no-repeat;
     border: 1px solid var(--border);
@@ -447,29 +424,28 @@
   }
   .visual-piscina {
     bottom: 20px; right: 20px; left: 20px; height: 240px;
-    border-radius: 14px;
+    border-radius: 3px;
     background:
       url('https://images.pexels.com/photos/37132198/pexels-photo-37132198.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1280') center/cover no-repeat;
     box-shadow: 0 8px 20px rgba(14, 34, 64, 0.12);
   }
   .visual-fundacao {
     bottom: 20px; right: 20px; left: 20px; height: 240px;
-    border-radius: 14px;
+    border-radius: 3px;
     background:
       url('https://images.pexels.com/photos/29735767/pexels-photo-29735767.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1280') center/cover no-repeat;
     box-shadow: 0 8px 20px rgba(14, 34, 64, 0.12);
   }
   .visual-fissura {
-    bottom: 20px; right: 20px; left: 20px; height: 240px;
-    border-radius: 14px;
+    bottom: 20px; right: 20px; left: 20px; height: 220px;
+    border-radius: 3px;
     background:
       url('https://images.pexels.com/photos/9990278/pexels-photo-9990278.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1280') center/cover no-repeat;
-    overflow: hidden;
     box-shadow: 0 8px 20px rgba(14, 34, 64, 0.12);
   }
   .visual-loja {
     bottom: 24px; right: 24px; width: 420px; height: 200px;
-    border-radius: 14px;
+    border-radius: 3px;
     background:
       linear-gradient(135deg, rgba(14, 34, 64, 0.30) 0%, rgba(46, 139, 61, 0.18) 100%),
       url('https://images.pexels.com/photos/13758314/pexels-photo-13758314.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=900&w=1280') center/cover no-repeat;
@@ -484,7 +460,7 @@
     color: rgba(255, 255, 255, 0.85);
     background: rgba(0, 0, 0, 0.55);
     backdrop-filter: blur(6px);
-    padding: 4px 8px; border-radius: 6px;
+    padding: 4px 8px; border-radius: 2px;
   }
 
   /* ─────────────── MODAL ─────────────── */
@@ -501,7 +477,7 @@
   @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
   .modal {
     background: #fff;
-    border-radius: var(--radius-lg);
+    border-radius: 4px;
     max-width: 760px; width: 100%;
     max-height: 90vh; overflow: auto;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
@@ -516,7 +492,7 @@
     display: inline-block;
     font-size: 11px; font-weight: 700; letter-spacing: 0.15em;
     color: var(--green-700); text-transform: uppercase;
-    padding: 4px 10px; background: var(--green-100); border-radius: 999px;
+    padding: 4px 10px; background: var(--green-100); border-radius: 2px;
     margin-bottom: 12px;
   }
   .modal-header h3 {
@@ -524,7 +500,7 @@
     letter-spacing: -0.02em; line-height: 1.15;
   }
   .modal-close {
-    width: 36px; height: 36px; border-radius: 50%;
+    width: 36px; height: 36px; border-radius: 3px;
     background: var(--bg-soft); color: var(--navy-900);
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0;
@@ -534,7 +510,7 @@
   .modal-image {
     margin: 0 32px;
     aspect-ratio: 16/9;
-    border-radius: var(--radius-md);
+    border-radius: 3px;
     background: var(--bg-soft) center/cover no-repeat;
     background-image: linear-gradient(135deg, var(--navy-700) 0%, var(--blue-500) 100%);
     position: relative;
@@ -546,7 +522,7 @@
     background: rgba(0, 0, 0, 0.55);
     backdrop-filter: blur(6px);
     color: rgba(255, 255, 255, 0.85);
-    padding: 4px 10px; border-radius: 999px;
+    padding: 4px 10px; border-radius: 2px;
     font-size: 10px; font-weight: 600; letter-spacing: 0.05em;
   }
   .modal-body {
@@ -569,14 +545,137 @@
   .modal-footer {
     padding: 20px 32px; border-top: 1px solid var(--border);
     background: var(--bg-soft);
-    border-bottom-left-radius: var(--radius-lg);
-    border-bottom-right-radius: var(--radius-lg);
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
     display: flex; align-items: center; justify-content: space-between;
     gap: 16px; flex-wrap: wrap;
   }
   .modal-footer .placeholder-note {
     font-size: 12px; color: var(--text-muted);
     font-style: italic;
+  }
+
+  /* ─────────────── OBRAS QUE FALAM POR SI ─────────────── */
+  .stories {
+    padding: 96px 0;
+    background: var(--bg-soft);
+  }
+  .stories-eyebrow {
+    font-size: 12px; font-weight: 700; letter-spacing: 0.2em;
+    color: var(--green-700); text-transform: uppercase; margin-bottom: 14px;
+  }
+  .stories-title {
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 800; letter-spacing: -0.025em; line-height: 1.1;
+    color: var(--navy-900); margin-bottom: 36px;
+  }
+
+  /* accordion */
+  .stories-accordion { border-top: 1px solid var(--border-strong); }
+  .story-item { border-bottom: 1px solid var(--border-strong); }
+  .story-trigger {
+    width: 100%; display: flex; align-items: center;
+    gap: 14px; padding: 18px 0;
+    background: none; border: none; cursor: pointer;
+    font-family: inherit; text-align: left;
+  }
+  .story-logo {
+    width: 28px; height: 28px; border-radius: 2px;
+    background: var(--bg-soft-2); border: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; font-size: 11px; font-weight: 800;
+    color: var(--navy-700); letter-spacing: 0.02em;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+  }
+  .story-item.open .story-logo {
+    background: var(--green-600); border-color: var(--green-600); color: #fff;
+  }
+  .story-headline {
+    flex: 1; font-size: 15px; font-weight: 600;
+    color: var(--navy-900); line-height: 1.35;
+    transition: color 0.15s;
+  }
+  .story-item.open .story-headline { color: var(--green-700); }
+  .story-trigger:hover .story-headline { color: var(--green-700); }
+  .story-toggle {
+    width: 26px; height: 26px; border-radius: 2px;
+    border: 1px solid var(--border-strong); background: #fff;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--navy-900); flex-shrink: 0;
+    font-size: 17px; line-height: 1; font-weight: 300;
+    transition: background 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .story-item.open .story-toggle {
+    background: var(--green-600); border-color: var(--green-600); color: #fff;
+  }
+
+  /* métricas estáticas */
+  .story-metrics {
+    display: flex; flex-direction: column; gap: 10px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+  .story-metric {
+    display: flex; align-items: baseline; gap: 10px;
+  }
+  .story-metric .val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 18px; font-weight: 700;
+    color: var(--navy-900); letter-spacing: -0.02em; line-height: 1;
+    flex-shrink: 0;
+  }
+  .story-metric .key {
+    font-size: 11px; color: var(--text-muted);
+  }
+
+  /* painel expansível — 2 colunas dentro do item aberto */
+  .story-body {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.38s cubic-bezier(.4,0,.2,1);
+  }
+  .story-item.open .story-body { grid-template-rows: 1fr; }
+  .story-body-inner { overflow: hidden; }
+  .story-body-content {
+    display: grid;
+    grid-template-columns: 1fr 1.7fr;
+    gap: 28px;
+    align-items: center;
+    padding: 20px 0 28px;
+  }
+  .story-desc {
+    font-size: 13px; line-height: 1.6;
+    color: var(--text-muted); margin-bottom: 16px;
+  }
+  /* imagem loop auto */
+  .story-img-wrap {
+    position: relative; width: 100%;
+    aspect-ratio: 4/3; border-radius: 3px;
+    overflow: hidden; border: 1px solid var(--border);
+  }
+  .story-img-panel {
+    position: absolute; inset: 0;
+    background-size: cover;
+    background-position: center 35%;
+    transition: opacity 2s ease;
+  }
+  .story-img-before { background-image: url('assets/before.png'); opacity: 1; }
+  .story-img-after  { background-image: url('assets/after.png');  opacity: 0; }
+  .story-img-wrap.show-after .story-img-before { opacity: 0; }
+  .story-img-wrap.show-after .story-img-after  { opacity: 1; }
+  .story-img-label {
+    position: absolute; top: 12px;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.14em;
+    text-transform: uppercase; padding: 4px 8px; border-radius: 2px;
+    pointer-events: none; transition: opacity 0.6s ease;
+  }
+  .story-img-label-before { left: 12px; background: rgba(14,34,64,0.75); color: #fff; }
+  .story-img-label-after  { right: 12px; background: rgba(46,139,61,0.85); color: #fff; opacity: 0; }
+  .story-img-wrap.show-after .story-img-label-before { opacity: 0; }
+  .story-img-wrap.show-after .story-img-label-after  { opacity: 1; }
+
+  @media (max-width: 960px) {
+    .story-body-content { grid-template-columns: 1fr; gap: 24px; }
   }
 
   /* ─────────────── COMO TRABALHAMOS ─────────────── */
@@ -589,7 +688,7 @@
     position: relative;
     background: var(--bg-soft);
     border: 1px solid var(--border);
-    border-radius: var(--radius-md);
+    border-radius: 3px;
     padding: 32px 24px 24px;
     overflow: hidden;
   }
@@ -607,31 +706,7 @@
     font-size: 14px; line-height: 1.55; color: var(--text-muted);
   }
 
-  /* ─────────────── DEPOIMENTOS ─────────────── */
-  .testimonials {
-    padding: 96px 0;
-    background: var(--navy-900);
-    color: #fff;
-  }
-  .testimonials .section-header h2 { color: #fff; }
-  .testimonials .section-header .eyebrow { color: var(--green-400); }
-  .testimonials .section-header p { color: rgba(255, 255, 255, 0.7); }
-  .testimonials-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
-  }
-  .testimonial-card {
-    background: var(--navy-800);
-    border: 1px solid rgba(255, 255, 255, 0.06);
-    border-radius: var(--radius-md);
-    padding: 28px;
-  }
-  .stars { color: var(--green-500); margin-bottom: 14px; letter-spacing: 2px; font-size: 14px; }
-  .testimonial-card blockquote {
-    font-size: 15px; line-height: 1.65; color: rgba(255, 255, 255, 0.88);
-    margin-bottom: 22px;
-  }
-  .testimonial-author { font-weight: 700; color: #fff; font-size: 15px; }
-  .testimonial-role { font-size: 13px; color: rgba(255, 255, 255, 0.55); margin-top: 2px; }
+
 
   /* ─────────────── INSTAGRAM ─────────────── */
   .instagram-section {
@@ -647,14 +722,14 @@
     display: inline-flex; align-items: center; gap: 12px;
     background: #fff;
     border: 1px solid var(--border);
-    border-radius: 999px;
+    border-radius: 3px;
     padding: 10px 18px;
     text-decoration: none;
     transition: border-color 0.15s, transform 0.15s;
   }
   .ig-handle:hover { border-color: var(--green-500); transform: translateY(-1px); }
   .ig-handle .ig-icon {
-    width: 32px; height: 32px; border-radius: 8px;
+    width: 32px; height: 32px; border-radius: 3px;
     background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
     display: flex; align-items: center; justify-content: center;
     color: #fff;
@@ -664,24 +739,35 @@
   .ig-handle .ig-username { font-size: 14px; font-weight: 700; color: var(--navy-900); }
   .ig-handle .ig-stats { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
 
-  .ig-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-  }
-  .ig-tile {
-    background: #fff;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    overflow: hidden;
-    aspect-ratio: 4/5;
+  /* carrossel */
+  .ig-carousel-wrapper {
     position: relative;
-    transition: transform 0.2s, box-shadow 0.2s;
   }
-  .ig-tile:hover {
-    transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
+  .ig-carousel {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+    /* fade-out direita */
+    -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
+            mask-image: linear-gradient(90deg, #000 0%, #000 88%, transparent 100%);
   }
+  .ig-carousel::-webkit-scrollbar { display: none; }
+  .ig-tile {
+    flex: 0 0 calc((100% - 4 * 10px) / 4.5);
+    scroll-snap-align: start;
+    background: var(--bg-soft-2);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    overflow: hidden;
+    aspect-ratio: 9/16;
+    position: relative;
+    transition: box-shadow 0.2s;
+  }
+  .ig-tile:hover { box-shadow: var(--shadow-md); }
   .ig-tile iframe {
     width: 100%;
     height: 100%;
@@ -691,47 +777,63 @@
   .ig-tile-loader {
     position: absolute; inset: 0; z-index: -1;
     display: flex; align-items: center; justify-content: center;
-    color: var(--text-light); font-size: 13px;
     background: var(--bg-soft-2);
     pointer-events: none;
   }
   .ig-tile-loader::before {
-    content: ''; width: 28px; height: 28px;
-    border: 3px solid var(--border);
+    content: ''; width: 24px; height: 24px;
+    border: 2px solid var(--border);
     border-top-color: var(--green-500);
     border-radius: 50%;
     animation: spin 0.8s linear infinite;
   }
   .ig-tile-loader span { display: none; }
   @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* setas */
+  .ig-nav {
+    display: flex; gap: 6px;
+  }
+  .ig-nav-btn {
+    width: 34px; height: 34px;
+    border: 1px solid var(--border-strong);
+    border-radius: 3px;
+    background: #fff;
+    color: var(--navy-900);
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .ig-nav-btn:hover { background: var(--bg-soft-2); border-color: var(--navy-700); }
+  .ig-nav-btn svg { width: 16px; height: 16px; }
+  .ig-nav-btn:disabled { opacity: 0.3; cursor: default; }
+
   .ig-cta {
-    margin-top: 32px; text-align: center;
+    margin-top: 28px; text-align: center;
   }
   .ig-cta a {
     display: inline-flex; align-items: center; gap: 10px;
-    padding: 14px 28px; border-radius: 999px;
+    padding: 12px 24px; border-radius: 3px;
     background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-    color: #fff; font-weight: 700; font-size: 15px;
+    color: #fff; font-weight: 700; font-size: 14px;
     text-decoration: none;
     transition: transform 0.1s, box-shadow 0.15s;
   }
   .ig-cta a:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(220, 39, 67, 0.3); }
-  .ig-cta a svg { width: 18px; height: 18px; }
+  .ig-cta a svg { width: 16px; height: 16px; }
 
   @media (max-width: 960px) {
-    .ig-grid { grid-template-columns: repeat(2, 1fr); }
-    .ig-grid .ig-tile:nth-child(n+5) { display: none; }
+    .ig-tile { flex: 0 0 calc((100% - 3 * 10px) / 3.4); }
   }
   @media (max-width: 600px) {
-    .ig-grid { grid-template-columns: 1fr; }
-    .ig-grid .ig-tile:nth-child(n+4) { display: none; }
+    .ig-tile { flex: 0 0 calc((100% - 2 * 10px) / 2.3); }
   }
 
   /* ─────────────── PRÉ-FOOTER ─────────────── */
   .pre-footer { padding: 64px 0 96px; background: #fff; }
   .pre-footer-card {
     background: linear-gradient(120deg, var(--navy-900) 0%, var(--navy-700) 70%, var(--green-700) 130%);
-    border-radius: var(--radius-xl);
+    border-radius: 4px;
     padding: 64px;
     color: #fff;
     display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center;
@@ -750,7 +852,7 @@
   }
   .check-list li::before {
     content: ''; width: 18px; height: 18px; flex-shrink: 0;
-    background: var(--green-500); border-radius: 50%;
+    background: var(--green-500); border-radius: 2px;
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='white'><path d='M6.4 11.2 3 7.7l1.4-1.4 2 2L11.6 3l1.4 1.4z'/></svg>");
     background-position: center; background-repeat: no-repeat;
     margin-top: 2px;
@@ -758,7 +860,7 @@
   .pre-footer-ctas { display: grid; gap: 12px; }
   .pre-footer-ctas a {
     display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-    padding: 18px 24px; border-radius: 14px;
+    padding: 18px 24px; border-radius: 3px;
     font-size: 16px; font-weight: 700;
     transition: transform 0.1s, background 0.15s;
   }
@@ -795,7 +897,7 @@
   .contact-list svg { width: 16px; height: 16px; flex-shrink: 0; margin-top: 3px; opacity: 0.7; }
   .socials { display: flex; gap: 8px; margin-top: 16px; }
   .socials a {
-    width: 38px; height: 38px; border-radius: 50%;
+    width: 38px; height: 38px; border-radius: 3px;
     background: rgba(255, 255, 255, 0.08);
     display: flex; align-items: center; justify-content: center;
     color: rgba(255, 255, 255, 0.7);
@@ -816,20 +918,17 @@
     .nav-links { display: none; }
     .about-grid { grid-template-columns: 1fr; gap: 32px; }
     .about-photo { aspect-ratio: 4/3; max-width: 100%; }
-    .benefits-grid { grid-template-columns: repeat(2, 1fr); }
     .bento-a, .bento-b, .bento-c, .bento-d, .bento-e, .bento-f {
       grid-column: span 12;
       min-height: 280px;
     }
     .bento-content { max-width: 70%; }
     .process-grid { grid-template-columns: repeat(2, 1fr); }
-    .testimonials-grid { grid-template-columns: 1fr; }
     .pre-footer-card { grid-template-columns: 1fr; padding: 40px; }
     .footer-grid { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 600px) {
     .big-numbers { grid-template-columns: 1fr; }
-    .benefits-grid { grid-template-columns: 1fr; }
     .footer-grid { grid-template-columns: 1fr; }
     .bento-card { padding: 24px; }
   }
@@ -940,46 +1039,6 @@
     </div>
   </section>
 
-  <!-- ─────────────── BENEFITS (Por que) ─────────────── -->
-  <section class="benefits">
-    <div class="container">
-      <div class="section-header">
-        <div class="eyebrow">Por que a Doutor Infiltração</div>
-        <h2>Tranquilidade que começa antes da obra acabar.</h2>
-      </div>
-      <div class="benefits-grid">
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-2 14-4-4 1.41-1.41L10 13.17l6.59-6.59L18 8l-8 8z"/></svg>
-          </div>
-          <h3>Garantia técnica</h3>
-          <p>Até 10 anos de garantia em sistemas de manta asfáltica.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 6 3 6h-2v6h-2v-6H9l3-6z"/></svg>
-          </div>
-          <h3>Materiais premium</h3>
-          <p>Trabalhamos com Sika, Viapol, Vedacit, Denver e Otto Baumgart.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
-          </div>
-          <h3>Prazo cumprido</h3>
-          <p>Cronograma detalhado e entrega no prazo combinado.</p>
-        </div>
-        <div class="benefit-card">
-          <div class="benefit-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
-          </div>
-          <h3>Equipe especializada</h3>
-          <p>Aplicadores certificados e treinados pelos fabricantes.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ─────────────── BENTO de soluções ─────────────── -->
   <section class="bento-section" id="solucoes">
     <div class="container">
@@ -1003,7 +1062,7 @@
           </div>
           <div class="bento-visual visual-laje"></div>
           <div class="bento-arrow">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="7" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 1h11M19 1v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 1L8 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
         </button>
 
@@ -1015,7 +1074,7 @@
           </div>
           <div class="bento-visual visual-banheiro"></div>
           <div class="bento-arrow">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="7" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 1h11M19 1v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 1L8 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
         </button>
 
@@ -1027,7 +1086,7 @@
           </div>
           <div class="bento-visual visual-piscina"></div>
           <div class="bento-arrow">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="7" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 1h11M19 1v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 1L8 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
         </button>
 
@@ -1039,11 +1098,11 @@
           </div>
           <div class="bento-visual visual-fundacao"></div>
           <div class="bento-arrow">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="7" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 1h11M19 1v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 1L8 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
         </button>
 
-        <!-- Card E: Fissuras -->
+        <!-- Card F: Loja de produtos (wide, dark) -->
         <button class="bento-card bento-e" data-case="fissuras">
           <div class="bento-content">
             <h3>Tratamento de fissuras e trincas</h3>
@@ -1051,7 +1110,7 @@
           </div>
           <div class="bento-visual visual-fissura"></div>
           <div class="bento-arrow">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="7" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 1h11M19 1v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 1L8 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
         </button>
 
@@ -1063,9 +1122,102 @@
           </div>
           <div class="bento-visual visual-loja"></div>
           <div class="bento-arrow">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
+            <svg viewBox="0 0 20 20" fill="none"><rect x="1" y="7" width="12" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 1h11M19 1v11" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M19 1L8 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
           </div>
         </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────── OBRAS QUE FALAM POR SI ─────────────── -->
+  <section class="stories" id="cases">
+    <div class="container">
+      <div class="stories-eyebrow">Cases reais</div>
+      <h2 class="stories-title">Obras que falam por si.</h2>
+
+      <div class="stories-accordion" id="storiesAccordion">
+
+        <!-- Item A -->
+        <div class="story-item open">
+          <button class="story-trigger">
+            <div class="story-logo">A</div>
+            <span class="story-headline">[ Nome do cliente ] resolve infiltração recorrente em laje de cobertura de 1.800 m².</span>
+            <span class="story-toggle">−</span>
+          </button>
+          <div class="story-body">
+            <div class="story-body-inner">
+              <div class="story-body-content">
+                <div class="story-left">
+                  <p class="story-desc">Laje de 1.800 m² com infiltrações recorrentes em 3 apartamentos. Sistema duplo de manta asfáltica 4 mm com proteção mecânica e camada drenante. Zero retorno em 18 meses.</p>
+                  <div class="story-metrics">
+                    <div class="story-metric"><div class="val">1.800 m²</div><div class="key">área impermeabilizada</div></div>
+                    <div class="story-metric"><div class="val">21 dias</div><div class="key">prazo de execução</div></div>
+                    <div class="story-metric"><div class="val">10 anos</div><div class="key">garantia técnica</div></div>
+                  </div>
+                </div>
+                <div class="story-img-wrap" id="storyImgWrap">
+                  <div class="story-img-panel story-img-before"></div>
+                  <div class="story-img-panel story-img-after"></div>
+                  <span class="story-img-label story-img-label-before">Antes</span>
+                  <span class="story-img-label story-img-label-after">Depois</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item B -->
+        <div class="story-item">
+          <button class="story-trigger">
+            <div class="story-logo">B</div>
+            <span class="story-headline">[ Nome do cliente ] elimina vazamentos entre andares em hotel boutique com 18 unidades.</span>
+            <span class="story-toggle">+</span>
+          </button>
+          <div class="story-body">
+            <div class="story-body-inner">
+              <div class="story-body-content">
+                <div class="story-left">
+                  <p class="story-desc">18 banheiros com vazamentos entre andares. Membrana poliuretânica em pisos e paredes até 1,8 m. Entregue em 12 dias sem interrupção da operação do hotel.</p>
+                  <div class="story-metrics">
+                    <div class="story-metric"><div class="val">18 un.</div><div class="key">banheiros tratados</div></div>
+                    <div class="story-metric"><div class="val">12 dias</div><div class="key">prazo de execução</div></div>
+                    <div class="story-metric"><div class="val">0</div><div class="key">retornos técnicos</div></div>
+                  </div>
+                </div>
+                <div class="story-img-wrap">
+                  <div class="story-img-panel" style="background-image:url('https://images.pexels.com/photos/16501255/pexels-photo-16501255.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1280'); opacity:1;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item C -->
+        <div class="story-item">
+          <button class="story-trigger">
+            <div class="story-logo">C</div>
+            <span class="story-headline">[ Nome do cliente ] elimina perda de 200 L/dia em piscina semi-olímpica municipal.</span>
+            <span class="story-toggle">+</span>
+          </button>
+          <div class="story-body">
+            <div class="story-body-inner">
+              <div class="story-body-content">
+                <div class="story-left">
+                  <p class="story-desc">Perda de 200 L/dia por infiltração estrutural. Restauração com argamassa polimérica e revestimento atóxico. Teste de estanqueidade de 72h passou em 100% dos pontos.</p>
+                  <div class="story-metrics">
+                    <div class="story-metric"><div class="val">200 L/dia</div><div class="key">perda eliminada</div></div>
+                    <div class="story-metric"><div class="val">9 dias</div><div class="key">prazo de execução</div></div>
+                    <div class="story-metric"><div class="val">8 anos</div><div class="key">garantia técnica</div></div>
+                  </div>
+                </div>
+                <div class="story-img-wrap">
+                  <div class="story-img-panel" style="background-image:url('https://images.pexels.com/photos/37132198/pexels-photo-37132198.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1280'); opacity:1;"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -1102,36 +1254,6 @@
     </div>
   </section>
 
-  <!-- ─────────────── DEPOIMENTOS ─────────────── -->
-  <section class="testimonials">
-    <div class="container">
-      <div class="section-header">
-        <div class="eyebrow">O que dizem</div>
-        <h2>Quem já confiou na Doutor Infiltração.</h2>
-      </div>
-      <div class="testimonials-grid">
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <blockquote>"Resolveram em uma semana o que outros tentaram por anos. Equipe pontual, organizada e o teste de estanqueidade no final foi o que selou a confiança."</blockquote>
-          <div class="testimonial-author">[ Nome do cliente ]</div>
-          <div class="testimonial-role">Criciúma — SC</div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <blockquote>"Diagnóstico técnico antes do orçamento fez toda a diferença. Não enfeitaram o problema, mostraram o que era e como resolveriam. Garantia em mãos no final da obra."</blockquote>
-          <div class="testimonial-author">[ Nome do cliente ]</div>
-          <div class="testimonial-role">Içara — SC</div>
-        </div>
-        <div class="testimonial-card">
-          <div class="stars">★★★★★</div>
-          <blockquote>"Indico para todos os clientes que precisam de impermeabilização. Trabalhamos juntos em três obras e nunca tivemos retorno técnico. Padrão alto."</blockquote>
-          <div class="testimonial-author">[ Nome do cliente ]</div>
-          <div class="testimonial-role">Engenheiro Civil</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- ─────────────── INSTAGRAM ─────────────── -->
   <section class="instagram-section">
     <div class="container">
@@ -1140,51 +1262,57 @@
           <div class="eyebrow" style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: var(--green-700); text-transform: uppercase; margin-bottom: 14px;">Instagram</div>
           <h2 style="font-size: clamp(28px, 3vw, 38px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; color: var(--navy-900); max-width: 22ch;">Acompanhe nossas obras no dia a dia.</h2>
         </div>
-        <a class="ig-handle" href="https://www.instagram.com/drinfiltracaocriciuma/" target="_blank" rel="noopener">
-          <span class="ig-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.85 5.85 0 0 0-2.13 1.39A5.85 5.85 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.32.79.74 1.46 1.39 2.13.66.66 1.34 1.07 2.13 1.39.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.85 5.85 0 0 0 2.13-1.39 5.85 5.85 0 0 0 1.39-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.85 5.85 0 0 0-1.39-2.13A5.85 5.85 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
-          </span>
-          <span class="ig-text">
-            <span class="ig-username">@drinfiltracaocriciuma</span>
-            <span class="ig-stats">740 seguidores · 299 publicações</span>
-          </span>
-        </a>
-      </div>
-
-      <div class="ig-grid" id="igGrid">
-        <!-- 6 embeds via iframe oficial Instagram -->
-        <div class="ig-tile">
-          <div class="ig-tile-loader"><span>Carregando…</span></div>
-          <iframe src="https://www.instagram.com/p/DXemi7mlLxH/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
-        </div>
-        <div class="ig-tile">
-          <div class="ig-tile-loader"><span>Carregando…</span></div>
-          <iframe src="https://www.instagram.com/p/DW9ItVHlKIS/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
-        </div>
-        <div class="ig-tile">
-          <div class="ig-tile-loader"><span>Carregando…</span></div>
-          <iframe src="https://www.instagram.com/p/DW6j9E0FPN-/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
-        </div>
-        <div class="ig-tile">
-          <div class="ig-tile-loader"><span>Carregando…</span></div>
-          <iframe src="https://www.instagram.com/p/DW3_Kx8FNVC/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
-        </div>
-        <div class="ig-tile">
-          <div class="ig-tile-loader"><span>Carregando…</span></div>
-          <iframe src="https://www.instagram.com/p/DW1aWoPR0fD/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
-        </div>
-        <div class="ig-tile">
-          <div class="ig-tile-loader"><span>Carregando…</span></div>
-          <iframe src="https://www.instagram.com/p/DWz3ck7lK7m/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+        <div style="display: flex; align-items: center; gap: 16px; flex-wrap: wrap;">
+          <a class="ig-handle" href="https://www.instagram.com/drinfiltracaocriciuma/" target="_blank" rel="noopener">
+            <span class="ig-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23a3.7 3.7 0 0 1-.9 1.38 3.7 3.7 0 0 1-1.38.9c-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63a5.85 5.85 0 0 0-2.13 1.39A5.85 5.85 0 0 0 .63 4.14C.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.32.79.74 1.46 1.39 2.13.66.66 1.34 1.07 2.13 1.39.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56a5.85 5.85 0 0 0 2.13-1.39 5.85 5.85 0 0 0 1.39-2.13c.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91a5.85 5.85 0 0 0-1.39-2.13A5.85 5.85 0 0 0 19.86.63C19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 12 18.16 6.16 6.16 0 0 0 12 5.84zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>
+            </span>
+            <span class="ig-text">
+              <span class="ig-username">@drinfiltracaocriciuma</span>
+              <span class="ig-stats">740 seguidores · 299 publicações</span>
+            </span>
+          </a>
+          <div class="ig-nav">
+            <button class="ig-nav-btn" id="igPrev" aria-label="Anterior">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.41 16.59 10.83 12l4.58-4.59L14 6l-6 6 6 6z"/></svg>
+            </button>
+            <button class="ig-nav-btn" id="igNext" aria-label="Próximo">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59 13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+            </button>
+          </div>
         </div>
       </div>
 
-      <div class="ig-cta">
-        <a href="https://www.instagram.com/drinfiltracaocriciuma/" target="_blank" rel="noopener">
-          Seguir no Instagram
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 7l-1.41 1.41L16.17 12l-3.58 3.59L14 17l5-5z"/></svg>
-        </a>
+      <div class="ig-carousel-wrapper">
+        <div class="ig-carousel" id="igCarousel">
+          <div class="ig-tile">
+            <div class="ig-tile-loader"><span>Carregando…</span></div>
+            <iframe src="https://www.instagram.com/p/DXemi7mlLxH/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+          <div class="ig-tile">
+            <div class="ig-tile-loader"><span>Carregando…</span></div>
+            <iframe src="https://www.instagram.com/p/DW9ItVHlKIS/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+          <div class="ig-tile">
+            <div class="ig-tile-loader"><span>Carregando…</span></div>
+            <iframe src="https://www.instagram.com/p/DW6j9E0FPN-/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+          <div class="ig-tile">
+            <div class="ig-tile-loader"><span>Carregando…</span></div>
+            <iframe src="https://www.instagram.com/p/DW3_Kx8FNVC/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+          <div class="ig-tile">
+            <div class="ig-tile-loader"><span>Carregando…</span></div>
+            <iframe src="https://www.instagram.com/p/DW1aWoPR0fD/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+          <div class="ig-tile">
+            <div class="ig-tile-loader"><span>Carregando…</span></div>
+            <iframe src="https://www.instagram.com/p/DWz3ck7lK7m/embed/?cr=1" loading="lazy" allowtransparency="true" scrolling="no"></iframe>
+          </div>
+        </div>
       </div>
+
+
     </div>
   </section>
 
@@ -1430,9 +1558,67 @@ document.getElementById('modalClose').addEventListener('click', closeModal);
 modalEl.addEventListener('click', e => {
   if (e.target === modalEl) closeModal();
 });
+// ── Stories accordion + loop antes→depois
+const storyItems = document.querySelectorAll('.story-item');
+const storyImgWrap = document.getElementById('storyImgWrap');
+let loopTimer = null;
+
+function startLoop() {
+  clearInterval(loopTimer);
+  storyImgWrap.classList.remove('show-after');
+  let showingAfter = false;
+  loopTimer = setInterval(() => {
+    showingAfter = !showingAfter;
+    storyImgWrap.classList.toggle('show-after', showingAfter);
+  }, 4000);
+}
+
+storyItems.forEach(item => {
+  item.querySelector('.story-trigger').addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    storyItems.forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.story-toggle').textContent = '+';
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      item.querySelector('.story-toggle').textContent = '−';
+      if (item === storyItems[0]) startLoop();
+      else clearInterval(loopTimer);
+    }
+  });
+});
+
+// inicializa loop no item A
+startLoop();
+
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') closeModal();
 });
+
+
+const carousel = document.getElementById('igCarousel');
+const prevBtn = document.getElementById('igPrev');
+const nextBtn = document.getElementById('igNext');
+
+function getScrollAmount() {
+  const tile = carousel.querySelector('.ig-tile');
+  return tile ? tile.offsetWidth + 10 : 240;
+}
+
+prevBtn.addEventListener('click', () => {
+  carousel.scrollBy({ left: -getScrollAmount() * 2, behavior: 'smooth' });
+});
+nextBtn.addEventListener('click', () => {
+  carousel.scrollBy({ left: getScrollAmount() * 2, behavior: 'smooth' });
+});
+
+carousel.addEventListener('scroll', () => {
+  prevBtn.disabled = carousel.scrollLeft <= 4;
+  nextBtn.disabled = carousel.scrollLeft + carousel.offsetWidth >= carousel.scrollWidth - 4;
+});
+prevBtn.disabled = true;
+
 </script>
 </body>
 </html>
